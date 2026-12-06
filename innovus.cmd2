@@ -1,0 +1,147 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Tue Nov  3 20:18:12 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+win
+set init_gnd_net VSS
+set init_lef_file {../foundary/gsclib045_tech.lef ../foundary/gsclib045_macro.lef}
+set init_design_settop 0
+set init_mmmc_file Default.view
+set init_pwr_net VDD
+init_design
+set init_gnd_net VSS
+set init_lef_file {../foundary/gsclib045_tech.lef ../foundary/gsclib045_macro.lef}
+set init_design_settop 0
+set init_mmmc_file Default.view
+set init_pwr_net VDD
+init_design
+set init_gnd_net VSS
+set init_lef_file {../foundary/gsclib045_tech.lef ../foundary/gsclib045_macro.lef}
+set init_design_settop 0
+set init_verilog netlist.v
+set init_mmmc_file Default.view
+set init_pwr_net VDD
+init_design
+getIoFlowFlag
+setIoFlowFlag 0
+floorPlan -coreMarginsBy die -site CoreSite -r 1 0.699988 2.6 2.66 2.5 2.5
+uiSetTool select
+getIoFlowFlag
+fit
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 0.7 bottom 0.7 left 0.7 right 0.7} -spacing {top 0.4 bottom 0.4 left 0.4 right 0.4} -offset {top 0.6 bottom 0.6 left 0.6 right 0.6} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer Metal6 -direction vertical -width 0.25 -spacing 0.4 -set_to_set_distance 10 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal11 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal11 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+saveFPlan top8.fpnew
+setSrouteMode -viaConnectToShape { noshape }
+sroute -connect { blockPin padPin padRing corePin floatingStripe } -layerChangeRange { Metal1(1) Metal11(11) } -blockPinTarget { nearestTarget } -padPinPortConnect { allPort oneGeom } -padPinTarget { nearestTarget } -corePinTarget { firstAfterRowEnd } -floatingStripeTarget { blockring padring ring stripe ringpin blockpin followpin } -allowJogging 1 -crossoverViaLayerRange { Metal1(1) Metal11(11) } -nets { VDD VSS } -allowLayerChange 1 -blockPin useLef -targetViaLayerRange { Metal1(1) Metal11(11) }
+setPlaceMode -fp false
+place_design
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top8_preCTS -outDir timingReports
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+optDesign -preCTS
+saveDesign top8
+ccopt_design
+timeDesign -postCTS
+routeDesign -globalDetail
+optDesign -postRoute
+timeDesign -postRoute
+timeDesign -postRoute -setup
+timeDesign -postRoute -hold
+verify_drc
+verifyConnectivity
+saveDesign final.enccheckDesign -all
+selectInst g3846__7410
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+setDelayCalMode -engine default -siAware true
+optDesign -postRoute
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+setDelayCalMode -engine default -siAware true
+optDesign -postRoute
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+setDelayCalMode -engine default -siAware true
+optDesign -postRoute
+verify_drc
+verifyConnectivity -type all
+zoomBox -0.20250 26.61900 37.73900 45.85200
+zoomBox 8.10700 34.53550 27.91300 44.57550
+zoomBox 12.44450 38.66850 22.78400 43.90950
+zoomBox 13.69650 39.97250 21.16700 43.75950
+zoomBox 13.32350 39.33100 22.11300 43.78650
+zoomBox 12.78500 38.63800 23.12600 43.88000
+zoomBox 12.15150 37.82250 24.31800 43.99000
+zoomBox 3.57500 32.53000 30.99600 46.43000
+zoomBox 9.97500 36.05450 26.81550 44.59100
+zoomBox 14.29250 38.17200 24.63500 43.41500
+zoomBox 16.97500 39.58050 23.32700 42.80050
+zoomBox 18.11950 40.24300 22.70900 42.56950
+zoomBox 19.25300 40.91400 22.07200 42.34300
+zoomBox 16.30000 39.16900 23.77700 42.95900
+zoomBox 8.47250 34.54200 28.29950 44.59250
+zoomBox -18.16100 18.79900 43.68850 50.15150
+zoomBox -25.07900 14.71000 47.68550 51.59550
+zoomBox -42.52000 5.20200 58.19200 56.25450
+zoomBox -57.77100 3.55600 60.71450 63.61800
+zoomBox -75.87650 1.73250 63.51850 72.39400
+zoomBox -30.86800 6.89350 54.73850 50.28850
+zoomBox -20.38200 8.30650 52.38350 45.19250
+zoomBox -56.26150 2.50550 62.22600 62.56850
+zoomBox -91.97400 -3.26900 72.02250 79.86350
+zoomBox -35.96100 0.80250 64.75400 51.85650
+zoomBox -14.36550 4.43250 58.40100 41.31900
+zoomBox -23.44600 2.31700 62.16150 45.71250
+zoomBox -33.96550 -0.22650 66.74900 50.82700
+zoomBox -46.34150 -3.21900 72.14600 56.84400

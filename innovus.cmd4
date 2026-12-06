@@ -1,0 +1,275 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Nov  4 16:22:55 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+win
+set init_gnd_net VSS
+set init_lef_file {../foundary/gsclib045_tech.lef ../foundary/gsclib045_macro.lef}
+set init_design_settop 0
+set init_verilog netlist.v
+set init_mmmc_file Default.view
+set init_pwr_net VDD
+init_design
+zoomBox -15.36350 5.82400 48.98050 38.44100
+zoomBox -40.44350 -19.88700 104.57350 53.62450
+getIoFlowFlag
+setIoFlowFlag 0
+floorPlan -coreMarginsBy die -site CoreSite -r 1 0.699988 2.6 2.66 2.5 2.5
+uiSetTool select
+getIoFlowFlag
+fit
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 1.5 bottom 1.5 left 1.5 right 1.5} -spacing {top 0.4 bottom 0.4 left 0.4 right 0.4} -offset {top 0.6 bottom 0.6 left 0.6 right 0.6} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 1 bottom 1 left 1 right 1} -spacing {top 0.4 bottom 0.4 left 0.4 right 0.4} -offset {top 0.6 bottom 0.6 left 0.6 right 0.6} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 1.2 bottom 1.2 left 1.2 right 1.2} -spacing {top 0.45 bottom 0.45 left 0.45 right 0.45} -offset {top 0.6 bottom 0.6 left 0.6 right 0.6} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 0.7 bottom 0.7 left 0.7 right 0.7} -spacing {top 0.45 bottom 0.45 left 0.45 right 0.45} -offset {top 0.6 bottom 0.6 left 0.6 right 0.6} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer Metal1 -direction horizontal -width 0.7 -spacing 0.45 -set_to_set_distance 10 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal11 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal11 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+zoomBox 1.49300 19.68550 39.43500 38.91900
+zoomBox 10.82150 27.09750 27.65650 35.63150
+zoomBox 1.49150 19.68500 39.43500 38.91900
+zoomBox -34.05200 -8.55600 84.31050 51.44400
+zoomBox -26.20550 -2.32100 74.40300 48.67900
+selectWire 1.5250 42.6600 46.6750 43.3600 1 VDD
+deleteSelectedFromFPlan
+deleteSelectedFromFPlan
+selectWire 0.3750 33.8100 47.8250 34.5100 1 VSS
+deleteSelectedFromFPlan
+selectWire 1.5250 32.6600 46.6750 33.3600 1 VDD
+deleteSelectedFromFPlan
+selectWire 0.3750 23.8100 47.8250 24.5100 1 VSS
+deleteSelectedFromFPlan
+selectWire 1.5250 22.6600 46.6750 23.3600 1 VDD
+deleteSelectedFromFPlan
+selectWire 0.3750 13.8100 47.8250 14.5100 1 VSS
+deleteSelectedFromFPlan
+selectWire 1.5250 12.6600 46.6750 13.3600 1 VDD
+deleteSelectedFromFPlan
+selectWire 0.3750 3.8100 47.8250 4.5100 1 VSS
+deleteSelectedFromFPlan
+selectWire 1.5250 2.6600 46.6750 3.3600 1 VDD
+deleteSelectedFromFPlan
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer Metal6 -direction vertical -width 0.7 -spacing 0.45 -set_to_set_distance 10 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal11 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal11 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+setSrouteMode -viaConnectToShape { noshape }
+sroute -connect { blockPin padPin padRing corePin floatingStripe } -layerChangeRange { Metal1(1) Metal11(11) } -blockPinTarget { nearestTarget } -padPinPortConnect { allPort oneGeom } -padPinTarget { nearestTarget } -corePinTarget { firstAfterRowEnd } -floatingStripeTarget { blockring padring ring stripe ringpin blockpin followpin } -allowJogging 1 -crossoverViaLayerRange { Metal1(1) Metal11(11) } -nets { VDD VSS } -allowLayerChange 1 -blockPin useLef -targetViaLayerRange { Metal1(1) Metal11(11) }
+undo
+saveFPlan top8.fpnew2
+setSrouteMode -viaConnectToShape { noshape }
+sroute -connect { blockPin padPin padRing corePin floatingStripe } -layerChangeRange { Metal1(1) Metal11(11) } -blockPinTarget { nearestTarget } -padPinPortConnect { allPort oneGeom } -padPinTarget { nearestTarget } -corePinTarget { firstAfterRowEnd } -floatingStripeTarget { blockring padring ring stripe ringpin blockpin followpin } -allowJogging 1 -crossoverViaLayerRange { Metal1(1) Metal11(11) } -nets { VDD VSS } -allowLayerChange 1 -blockPin useLef -targetViaLayerRange { Metal1(1) Metal11(11) }
+setPlaceMode -fp false
+place_design
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top8_preCTS -outDir timingReports
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+optDesign -preCTS
+ccopt_design
+timeDesign -postCTS
+routeDesign -globalDetail
+optDesign -postRoute
+timeDesign -postRoute
+timeDesign -postRoute -setup
+timeDesign -postRoute -hold
+verify_drc
+verifyConnectivity
+zoomBox -7.20700 20.14800 45.31150 46.77050
+zoomBox 2.70950 31.87650 30.12650 45.77450
+zoomBox 9.52550 37.34550 23.83750 44.60050
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+setDelayCalMode -engine default -siAware true
+optDesign -postRoute
+verify_drc
+verifyConnectivity
+zoomBox 4.85200 34.01950 32.26950 47.91800
+zoomBox -7.40750 25.29550 54.38750 56.62050
+zoomBox 14.62750 40.97650 14.40450 48.78000
+zoomBox -7.69000 25.35600 48.80650 53.99500
+zoomBox -49.95550 -20.14850 126.27900 69.18750
+setLayerPreference violation -isVisible 1
+violationBrowser -all -no_display_false -displayByLayer
+deleteFiller
+verify_drc
+violationBrowser -all -no_display_false -displayByLayer
+violationBrowserClose
+zoomBox -9.03300 3.41500 57.43450 37.10850
+zoomBox -3.00300 10.81750 37.81650 31.50950
+zoomBox -0.40800 16.31100 24.66050 29.01850
+zoomBox 0.21150 17.62250 21.52000 28.42400
+zoomBox -1.26500 14.82200 28.22800 29.77250
+zoomBox 1.27600 19.64500 16.67300 27.45000
+zoomBox 3.89900 22.00350 9.70650 24.94750
+zoomBox 4.98850 22.77450 7.17950 23.88500
+selectInst g2573__2346
+deselectAll
+selectInst g2573__2346
+zoomBox 3.11700 21.48650 9.95350 24.95200
+zoomBox 2.07800 20.80450 11.54000 25.60100
+zoomBox 3.95750 23.00100 8.15650 25.12950
+zoomBox 4.79100 23.97500 6.65500 24.92000
+zoomBox 4.89050 24.09150 6.47550 24.89500
+zoomBox 4.97500 24.19050 6.32250 24.87350
+zoomBox 3.95200 22.99700 8.15900 25.12950
+zoomBox 0.78350 19.37200 13.90700 26.02450
+zoomBox -6.90650 10.61300 27.89150 28.25250
+zoomBox -18.21200 -2.26350 48.45100 31.52900
+zoomBox -72.82850 -39.53550 103.92850 50.06550
+fit
+zoomBox -0.87050 18.38550 51.64400 45.00600
+zoomBox 3.54850 22.34050 48.18600 44.96800
+zoomBox 15.40300 33.05350 38.70450 44.86550
+zoomBox 20.30700 37.45450 34.61700 44.70850
+zoomBox 22.47200 39.39800 32.81150 44.63900
+zoomBox 23.31800 40.15700 32.10650 44.61200
+zoomBox 24.03650 40.80200 31.50700 44.58900
+zoomBox 24.87750 41.21750 31.22750 44.43650
+zoomBox 25.59250 41.57100 30.99000 44.30700
+zoomBox 26.71650 42.12650 30.61650 44.10350
+zoomBox 27.68650 42.79800 30.08250 44.01250
+zoomBox 27.91850 42.95800 29.95500 43.99050
+zoomBox 28.11500 43.09450 29.84650 43.97200
+zoomBox 28.26450 43.18400 29.73600 43.93000
+zoomBox 28.49900 43.32450 29.56250 43.86350
+zoomBox 28.59050 43.37900 29.49450 43.83750
+zoomBox 28.73350 43.46500 29.38850 43.79700
+zoomBox 28.79000 43.49900 29.34650 43.78100
+zoomBox 28.93650 43.60850 29.22750 43.75600
+zoomBox 28.96100 43.62100 29.20850 43.74650
+zoomBox 29.03850 43.66200 29.14900 43.71800
+zoomBox 29.07150 43.68400 29.12100 43.70900
+zoomBox 29.07500 43.68650 29.11750 43.70800
+zoomBox 29.08750 43.69550 29.10650 43.70500
+pan 0.00650 14.61000
+zoomBox 29.09500 43.69750 29.10350 43.70200
+deselectAll
+selectMarker 28.6000 43.6400 29.6000 43.7600 1 1 6
+deselectAll
+selectMarker 28.6000 43.6400 29.6000 43.7600 1 1 6
+zoomBox 29.08400 43.69250 29.10950 43.70550
+zoomBox 29.04850 43.67600 29.13050 43.71750
+zoomBox 28.93850 43.62650 29.19700 43.75750
+zoomBox 28.73500 43.53350 29.32200 43.83100
+zoomBox 27.75900 43.08950 29.91900 44.18450
+zoomBox 24.17550 41.46150 32.10750 45.48250
+zoomBox 16.04400 37.76600 37.07950 48.42900
+zoomBox -18.80850 21.92700 58.38850 61.05950
+fit
+ccopt_design
+timeDesign -postCTS
+routeDesign -globalDetail
+optDesign -postRoute
+verify_drc
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+setDelayCalMode -engine default -siAware true
+optDesign -postRoute
+verify_drc
+place_design
+refinePlace
+clearDrc
+routeDesign -global -detail
+ecoRoute
+verify_drc
+routeDesign -viaEnclosure -drc
+ecoRoute -target drc
+routeDesign -global -detail
+verify_drc
+checkPlace
+refinePlace
+verify_drc -limit 1000 -report drc_violations.rpt
+editDelete -type SignalWire
+routeDesign -global -detail
+ecoRoute -fix_drc
+place_design -incremental
+routeDesign -global -detailverfy_drc
+verify_drc
+editDelete -type SignalWire
+editDelete -type Regular -use SIGNAL
+routeDesign -global -detail
+routeDesign
+verify_drc
+ecoRoute -fix_drc
+verify_drc
+editDelete -type Regular -use SIGNAL
+refinePlace -preserveRouting false
+ecoRoute -fix_drc
+verify_drc
+verify_drc -limit 1000 -report drc_shorts.rpt
+editDelete -type Special -use POWER
+editDelete -type Special -use GROUND
+editDelete -type Patch
+editDelete -type Special -use POWER
+editDelete -type Special -use POWER
+floorPlan -r 1.0 0.7 10 10 10 10
+globalNetConnect VDD -type pgpin -pin VDD -all
+globalNetConnect VSS -type pgpin -pin VSS -all
+place_design
+sroute -connect { corePin }
+routeDesign
+verify_drc
+fit
+saveDesign top8_drc_clean.enc
+streamOut top8.gds -mapFile gds2.map -libName DesignLib -units 1000 -mode ALL
+saveDesign top8.enc
+saveNetlist top8.v
+streamOut top8.enc -mapFile stramOut.map -libName DesignLib -units 2000 -mode ALL
+streamOut top8.enc -mapFile gds2.map -libName DesignLib -units 2000 -mode ALL
+streamOut top8.enc -mapFile ../../../install/FOUNDRY/digital/45nm/LIBS/qx/mapFile -libName DesignLib -units 2000 -mode ALL
+streamOut top8.enc -mapFile ../../../install/FOUNDRY/digital/45nm/LIBS/qx/mapFile -libName DesignLib -units 2000 -mode ALL
+streamOut top8.gds -libName DesignLib -units 1000 -mode ALL
+streamOut top8.gds -mapFile gds2.map -libName DesignLib -units 1000 -mode ALL
+streamOut top8.enc -mapFile ../../../install/FOUNDRY/digital/45nm/LIBS/qx/mapFile -libName DesignLib -units 2000 -mode ALL
+streamOut top8.gds -libName DesignLib -units 2000 -mode ALL

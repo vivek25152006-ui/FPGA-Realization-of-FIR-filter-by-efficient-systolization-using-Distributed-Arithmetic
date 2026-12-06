@@ -1,0 +1,648 @@
+[11/03 17:59:32      0s] 
+[11/03 17:59:32      0s] Cadence Innovus(TM) Implementation System.
+[11/03 17:59:32      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[11/03 17:59:32      0s] 
+[11/03 17:59:32      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+[11/03 17:59:32      0s] Options:	
+[11/03 17:59:32      0s] Date:		Tue Nov  3 17:59:32 2026
+[11/03 17:59:32      0s] Host:		cad7 (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (6cores*12cpus*Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz 12288KB)
+[11/03 17:59:32      0s] OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+[11/03 17:59:32      0s] 
+[11/03 17:59:32      0s] License:
+[11/03 17:59:33      0s] 		[17:59:33.411617] Configured Lic search path (21.01-s002): 5280@172.16.16.28
+
+[11/03 17:59:33      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[11/03 17:59:33      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[11/03 17:59:43      9s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+[11/03 17:59:45     11s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+[11/03 17:59:45     11s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+[11/03 17:59:45     11s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+[11/03 17:59:45     11s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+[11/03 17:59:45     11s] @(#)CDS: CPE v21.15-s076
+[11/03 17:59:45     11s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[11/03 17:59:45     11s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[11/03 17:59:45     11s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[11/03 17:59:45     11s] @(#)CDS: RCDB 11.15.0
+[11/03 17:59:45     11s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
+[11/03 17:59:45     11s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
+[11/03 17:59:45     11s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_73547_cad7_vlsi7_0wkUus.
+
+[11/03 17:59:45     11s] Change the soft stacksize limit to 0.2%RAM (31 mbytes). Set global soft_stack_size_limit to change the value.
+[11/03 17:59:47     13s] 
+[11/03 17:59:47     13s] **INFO:  MMMC transition support version v31-84 
+[11/03 17:59:47     13s] 
+[11/03 17:59:47     13s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[11/03 17:59:47     13s] <CMD> suppressMessage ENCEXT-2799
+[11/03 17:59:47     13s] <CMD> getVersion
+[11/03 17:59:47     13s] <CMD> getVersion
+[11/03 17:59:47     13s] <CMD> getVersion
+[11/03 17:59:48     13s] [INFO] Loading PVS 22.20 fill procedures
+[11/03 17:59:48     13s] <CMD> win
+[11/03 18:03:28     42s] <CMD> set init_gnd_net VSS
+[11/03 18:03:28     42s] <CMD> set init_lef_file {../foundary/gsclib045_tech.lef ../foundary/gsclib045_macro.lef}
+[11/03 18:03:28     42s] <CMD> set init_design_settop 0
+[11/03 18:03:28     42s] <CMD> set init_verilog netlist.v
+[11/03 18:03:28     42s] <CMD> set init_mmmc_file Default.view
+[11/03 18:03:28     42s] <CMD> set init_pwr_net VDD
+[11/03 18:03:28     42s] <CMD> init_design
+[11/03 18:03:28     42s] #% Begin Load MMMC data ... (date=11/03 18:03:28, mem=1018.8M)
+[11/03 18:03:28     42s] **ERROR: (TCLCMD-982):	Missing required argument '-timing' or '-si' or '-aocv' or '-socv' or '-lvf' or '-fit' in command 'create_library_set'
+**ERROR: (IMPSYT-16088):	Specify the name of Library Set.
+[11/03 18:04:55     54s] <CMD> set init_gnd_net VSS
+[11/03 18:04:55     54s] <CMD> set init_lef_file {../foundary/gsclib045_tech.lef ../foundary/gsclib045_macro.lef}
+[11/03 18:04:55     54s] <CMD> set init_design_settop 0
+[11/03 18:04:55     54s] <CMD> set init_verilog netlist.v
+[11/03 18:04:55     54s] <CMD> set init_mmmc_file Default.view
+[11/03 18:04:55     54s] <CMD> set init_pwr_net VDD
+[11/03 18:04:55     54s] <CMD> init_design
+[11/03 18:04:55     54s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[11/03 18:04:55     54s] % Begin Load MMMC data ... (date=11/03 18:04:55, mem=1016.1M)
+[11/03 18:04:55     54s] Extraction setup Started 
+[11/03 18:04:55     54s] 
+[11/03 18:04:55     54s] Trim Metal Layers:
+[11/03 18:04:55     54s] 
+[11/03 18:04:55     54s] Trim Metal Layers:
+[11/03 18:04:55     54s] 
+[11/03 18:04:55     54s] Trim Metal Layers:
+[11/03 18:04:55     54s] **ERROR: (TCLCMD-982):	Missing required argument '-timing' or '-si' or '-aocv' or '-socv' or '-lvf' or '-fit' in command 'create_library_set'
+<CMD> set init_gnd_net VSS
+[11/03 18:24:28    446s] <CMD> set init_lef_file {../foundary/gsclib045_tech.lef ../foundary/gsclib045_macro.lef}
+[11/03 18:24:28    446s] <CMD> set init_design_settop 0
+[11/03 18:24:28    446s] <CMD> set init_verilog netlist.v
+[11/03 18:24:28    446s] <CMD> set init_mmmc_file Default.view
+[11/03 18:24:28    446s] <CMD> set init_pwr_net VDD
+[11/03 18:24:28    446s] <CMD> init_design
+[11/03 18:24:28    446s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[11/03 18:24:28    446s] % Begin Load MMMC data ... (date=11/03 18:24:28, mem=1108.7M)
+[11/03 18:24:28    446s] % End Load MMMC data ... (date=11/03 18:24:28, total cpu=0:00:00.0, real=0:00:00.0, peak res=1108.7M, current mem=1108.7M)
+[11/03 18:24:28    446s] 
+[11/03 18:24:28    446s] Loading LEF file ../foundary/gsclib045_tech.lef ...
+[11/03 18:24:28    446s] 
+[11/03 18:24:28    446s] Loading LEF file ../foundary/gsclib045_macro.lef ...
+[11/03 18:24:28    446s] Set DBUPerIGU to M2 pitch 400.
+[11/03 18:24:28    446s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[11/03 18:24:28    446s] Type 'man IMPLF-200' for more detail.
+[11/03 18:24:28    446s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[11/03 18:24:28    446s] Loading view definition file from Default.view
+[11/03 18:24:28    446s] Reading max_timing_library timing library '/home/vlsi7/FIR_FILter/foundary/slow_vdd1v0_basicCells.lib' ...
+[11/03 18:24:28    446s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/vlsi7/FIR_FILter/foundary/slow_vdd1v0_basicCells.lib)
+[11/03 18:24:28    446s] Read 480 cells in library 'slow_vdd1v0' 
+[11/03 18:24:28    446s] Ending "PreSetAnalysisView" (total cpu=0:00:00.4, real=0:00:00.0, peak res=1173.2M, current mem=1129.2M)
+[11/03 18:24:28    446s] *** End library_loading (cpu=0.01min, real=0.00min, mem=25.5M, fe_cpu=7.45min, fe_real=24.93min, fe_mem=1076.3M) ***
+[11/03 18:24:28    446s] % Begin Load netlist data ... (date=11/03 18:24:28, mem=1129.2M)
+[11/03 18:24:28    446s] *** Begin netlist parsing (mem=1076.3M) ***
+[11/03 18:24:28    446s] Created 480 new cells from 1 timing libraries.
+[11/03 18:24:28    446s] Reading netlist ...
+[11/03 18:24:28    446s] Backslashed names will retain backslash and a trailing blank character.
+[11/03 18:24:28    446s] Reading verilog netlist 'netlist.v'
+[11/03 18:24:28    446s] 
+[11/03 18:24:28    446s] *** Memory Usage v#1 (Current mem = 1076.312M, initial mem = 483.863M) ***
+[11/03 18:24:28    446s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1076.3M) ***
+[11/03 18:24:28    446s] % End Load netlist data ... (date=11/03 18:24:28, total cpu=0:00:00.0, real=0:00:00.0, peak res=1138.5M, current mem=1138.5M)
+[11/03 18:24:28    446s] Top level cell is top8.
+[11/03 18:24:28    446s] Hooked 480 DB cells to tlib cells.
+[11/03 18:24:28    446s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1147.2M, current mem=1147.2M)
+[11/03 18:24:28    446s] Starting recursive module instantiation check.
+[11/03 18:24:28    446s] No recursion found.
+[11/03 18:24:28    446s] Building hierarchical netlist for Cell top8 ...
+[11/03 18:24:28    446s] *** Netlist is unique.
+[11/03 18:24:28    446s] Setting Std. cell height to 3420 DBU (smallest netlist inst).
+[11/03 18:24:28    446s] ** info: there are 575 modules.
+[11/03 18:24:28    446s] ** info: there are 460 stdCell insts.
+[11/03 18:24:28    447s] 
+[11/03 18:24:28    447s] *** Memory Usage v#1 (Current mem = 1130.727M, initial mem = 483.863M) ***
+[11/03 18:24:28    447s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/03 18:24:28    447s] Type 'man IMPFP-3961' for more detail.
+[11/03 18:24:28    447s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/03 18:24:28    447s] Type 'man IMPFP-3961' for more detail.
+[11/03 18:24:28    447s] Start create_tracks
+[11/03 18:24:29    447s] Extraction setup Started 
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] Trim Metal Layers:
+[11/03 18:24:29    447s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[11/03 18:24:29    447s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[11/03 18:24:29    447s] Type 'man IMPEXT-6202' for more detail.
+[11/03 18:24:29    447s] Reading Capacitance Table File ../foundary/cln28hpl_1p10m+alrdl_5x2yu2yz_typical.capTbl ...
+[11/03 18:24:29    447s] Cap table was created using Encounter 10.10-b056_1.
+[11/03 18:24:29    447s] Process name: cln28hpl_1p10m+alrdl_5x2yu2yz_typical.
+[11/03 18:24:29    447s] Set Shrink Factor to 0.90000
+[11/03 18:24:29    447s] Importing multi-corner RC tables ... 
+[11/03 18:24:29    447s] Summary of Active RC-Corners : 
+[11/03 18:24:29    447s]  
+[11/03 18:24:29    447s]  Analysis View: worst_case
+[11/03 18:24:29    447s]     RC-Corner Name        : delay_rc_corner
+[11/03 18:24:29    447s]     RC-Corner Index       : 0
+[11/03 18:24:29    447s]     RC-Corner Temperature : 25 Celsius
+[11/03 18:24:29    447s]     RC-Corner Cap Table   : '../foundary/cln28hpl_1p10m+alrdl_5x2yu2yz_typical.capTbl'
+[11/03 18:24:29    447s]     RC-Corner PreRoute Res Factor         : 1
+[11/03 18:24:29    447s]     RC-Corner PreRoute Cap Factor         : 1
+[11/03 18:24:29    447s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/03 18:24:29    447s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/03 18:24:29    447s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/03 18:24:29    447s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[11/03 18:24:29    447s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[11/03 18:24:29    447s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[11/03 18:24:29    447s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[11/03 18:24:29    447s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/03 18:24:29    447s]     RC-Corner Technology file: '../foundary/qrcTechFile'
+[11/03 18:24:29    447s]  
+[11/03 18:24:29    447s]  Analysis View: best_case
+[11/03 18:24:29    447s]     RC-Corner Name        : delay_rc_corner
+[11/03 18:24:29    447s]     RC-Corner Index       : 0
+[11/03 18:24:29    447s]     RC-Corner Temperature : 25 Celsius
+[11/03 18:24:29    447s]     RC-Corner Cap Table   : '../foundary/cln28hpl_1p10m+alrdl_5x2yu2yz_typical.capTbl'
+[11/03 18:24:29    447s]     RC-Corner PreRoute Res Factor         : 1
+[11/03 18:24:29    447s]     RC-Corner PreRoute Cap Factor         : 1
+[11/03 18:24:29    447s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/03 18:24:29    447s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/03 18:24:29    447s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/03 18:24:29    447s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[11/03 18:24:29    447s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[11/03 18:24:29    447s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[11/03 18:24:29    447s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[11/03 18:24:29    447s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/03 18:24:29    447s]     RC-Corner Technology file: '../foundary/qrcTechFile'
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] Trim Metal Layers:
+[11/03 18:24:29    447s] LayerId::1 widthSet size::4
+[11/03 18:24:29    447s] LayerId::2 widthSet size::4
+[11/03 18:24:29    447s] LayerId::3 widthSet size::4
+[11/03 18:24:29    447s] LayerId::4 widthSet size::4
+[11/03 18:24:29    447s] LayerId::5 widthSet size::4
+[11/03 18:24:29    447s] LayerId::6 widthSet size::4
+[11/03 18:24:29    447s] LayerId::7 widthSet size::5
+[11/03 18:24:29    447s] LayerId::8 widthSet size::5
+[11/03 18:24:29    447s] LayerId::9 widthSet size::5
+[11/03 18:24:29    447s] LayerId::10 widthSet size::4
+[11/03 18:24:29    447s] LayerId::11 widthSet size::3
+[11/03 18:24:29    447s] Updating RC grid for preRoute extraction ...
+[11/03 18:24:29    447s] eee: pegSigSF::1.070000
+[11/03 18:24:29    447s] Initializing multi-corner capacitance tables ... 
+[11/03 18:24:29    447s] Initializing multi-corner resistance tables ...
+[11/03 18:24:29    447s] Creating RPSQ from WeeR and WRes ...
+[11/03 18:24:29    447s] eee: l::1 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/03 18:24:29    447s] eee: l::2 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/03 18:24:29    447s] eee: l::3 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/03 18:24:29    447s] eee: l::4 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/03 18:24:29    447s] eee: l::5 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/03 18:24:29    447s] eee: l::6 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/03 18:24:29    447s] eee: l::7 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/03 18:24:29    447s] eee: l::8 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/03 18:24:29    447s] eee: l::9 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/03 18:24:29    447s] eee: l::10 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/03 18:24:29    447s] eee: l::11 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/03 18:24:29    447s] {RT delay_rc_corner 0 11 11 {7 0} {10 0} 2}
+[11/03 18:24:29    447s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 wcR=0.772700 newSi=0.000000 wHLS=1.931750 siPrev=0 viaL=0.000000
+[11/03 18:24:29    447s] *Info: initialize multi-corner CTS.
+[11/03 18:24:29    447s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1412.2M, current mem=1182.6M)
+[11/03 18:24:29    447s] Reading timing constraints file 'constraint.sdc' ...
+[11/03 18:24:29    447s] Current (total cpu=0:07:27, real=0:24:57, peak res=1433.7M, current mem=1433.7M)
+[11/03 18:24:29    447s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File constraint.sdc, Line 7).
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File constraint.sdc, Line 8).
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] INFO (CTE): Reading of timing constraints file constraint.sdc completed, with 2 WARNING
+[11/03 18:24:29    447s] Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1452.3M, current mem=1452.3M)
+[11/03 18:24:29    447s] Current (total cpu=0:07:27, real=0:24:57, peak res=1452.3M, current mem=1452.3M)
+[11/03 18:24:29    447s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[11/03 18:24:29    447s] Summary for sequential cells identification: 
+[11/03 18:24:29    447s]   Identified SBFF number: 104
+[11/03 18:24:29    447s]   Identified MBFF number: 0
+[11/03 18:24:29    447s]   Identified SB Latch number: 0
+[11/03 18:24:29    447s]   Identified MB Latch number: 0
+[11/03 18:24:29    447s]   Not identified SBFF number: 16
+[11/03 18:24:29    447s]   Not identified MBFF number: 0
+[11/03 18:24:29    447s]   Not identified SB Latch number: 0
+[11/03 18:24:29    447s]   Not identified MB Latch number: 0
+[11/03 18:24:29    447s]   Number of sequential cells which are not FFs: 32
+[11/03 18:24:29    447s] Total number of combinational cells: 318
+[11/03 18:24:29    447s] Total number of sequential cells: 152
+[11/03 18:24:29    447s] Total number of tristate cells: 10
+[11/03 18:24:29    447s] Total number of level shifter cells: 0
+[11/03 18:24:29    447s] Total number of power gating cells: 0
+[11/03 18:24:29    447s] Total number of isolation cells: 0
+[11/03 18:24:29    447s] Total number of power switch cells: 0
+[11/03 18:24:29    447s] Total number of pulse generator cells: 0
+[11/03 18:24:29    447s] Total number of always on buffers: 0
+[11/03 18:24:29    447s] Total number of retention cells: 0
+[11/03 18:24:29    447s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[11/03 18:24:29    447s] Total number of usable buffers: 16
+[11/03 18:24:29    447s] List of unusable buffers:
+[11/03 18:24:29    447s] Total number of unusable buffers: 0
+[11/03 18:24:29    447s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[11/03 18:24:29    447s] Total number of usable inverters: 19
+[11/03 18:24:29    447s] List of unusable inverters:
+[11/03 18:24:29    447s] Total number of unusable inverters: 0
+[11/03 18:24:29    447s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[11/03 18:24:29    447s] Total number of identified usable delay cells: 8
+[11/03 18:24:29    447s] List of identified unusable delay cells:
+[11/03 18:24:29    447s] Total number of identified unusable delay cells: 0
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] TimeStamp Deleting Cell Server Begin ...
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] TimeStamp Deleting Cell Server End ...
+[11/03 18:24:29    447s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1474.5M, current mem=1474.5M)
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[11/03 18:24:29    447s] Summary for sequential cells identification: 
+[11/03 18:24:29    447s]   Identified SBFF number: 104
+[11/03 18:24:29    447s]   Identified MBFF number: 0
+[11/03 18:24:29    447s]   Identified SB Latch number: 0
+[11/03 18:24:29    447s]   Identified MB Latch number: 0
+[11/03 18:24:29    447s]   Not identified SBFF number: 16
+[11/03 18:24:29    447s]   Not identified MBFF number: 0
+[11/03 18:24:29    447s]   Not identified SB Latch number: 0
+[11/03 18:24:29    447s]   Not identified MB Latch number: 0
+[11/03 18:24:29    447s]   Number of sequential cells which are not FFs: 32
+[11/03 18:24:29    447s]  Visiting view : worst_case
+[11/03 18:24:29    447s]    : PowerDomain = none : Weighted F : unweighted  = 36.80 (1.000) with rcCorner = 0
+[11/03 18:24:29    447s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/03 18:24:29    447s]  Visiting view : best_case
+[11/03 18:24:29    447s]    : PowerDomain = none : Weighted F : unweighted  = 36.80 (1.000) with rcCorner = 0
+[11/03 18:24:29    447s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/03 18:24:29    447s] TLC MultiMap info (StdDelay):
+[11/03 18:24:29    447s]   : max_delay_corner + max_timing_library + 1 + no RcCorner := 20.1ps
+[11/03 18:24:29    447s]   : max_delay_corner + max_timing_library + 1 + delay_rc_corner := 36.8ps
+[11/03 18:24:29    447s]  Setting StdDelay to: 36.8ps
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] TimeStamp Deleting Cell Server Begin ...
+[11/03 18:24:29    447s] 
+[11/03 18:24:29    447s] TimeStamp Deleting Cell Server End ...
+[11/03 18:24:29    447s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[11/03 18:33:28    504s] <CMD> getIoFlowFlag
+[11/03 18:35:06    514s] <CMD> setIoFlowFlag 0
+[11/03 18:35:06    514s] <CMD> floorPlan -coreMarginsBy die -site CoreSite -r 1 0.699988 2.6 2.66 2.5 2.5
+[11/03 18:35:06    514s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/03 18:35:06    514s] Type 'man IMPFP-3961' for more detail.
+[11/03 18:35:06    514s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/03 18:35:06    514s] Type 'man IMPFP-3961' for more detail.
+[11/03 18:35:06    514s] Start create_tracks
+[11/03 18:35:06    514s] <CMD> uiSetTool select
+[11/03 18:35:06    514s] <CMD> getIoFlowFlag
+[11/03 18:35:06    514s] <CMD> fit
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingOffset 1.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingThreshold 1.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingJogDistance 1.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingLayers {}
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingOffset 1.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingThreshold 1.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingJogDistance 1.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingLayers {}
+[11/03 18:35:36    517s] <CMD> set sprCreateIeStripeWidth 10.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeStripeThreshold 1.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeStripeWidth 10.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeStripeThreshold 1.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingOffset 1.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingThreshold 1.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingJogDistance 1.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeRingLayers {}
+[11/03 18:35:36    517s] <CMD> set sprCreateIeStripeWidth 10.0
+[11/03 18:35:36    517s] <CMD> set sprCreateIeStripeThreshold 1.0
+[11/03 18:43:05    565s] 
+[11/03 18:43:05    565s] viaInitial starts at Tue Nov  3 18:43:05 2026
+viaInitial ends at Tue Nov  3 18:43:05 2026
+<CMD> setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+[11/03 18:44:19    573s] The ring targets are set to core/block ring wires.
+[11/03 18:44:19    573s] addRing command will consider rows while creating rings.
+[11/03 18:44:19    573s] addRing command will disallow rings to go over rows.
+[11/03 18:44:19    573s] addRing command will ignore shorts while creating rings.
+[11/03 18:44:19    573s] <CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 0.7 bottom 0.7 left 0.7 right 0.7} -spacing {top 0.2 bottom 0.2 left 0.2 right 0.2} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+[11/03 18:44:19    573s] 
+[11/03 18:44:19    573s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1603.6M)
+[11/03 18:44:19    573s] **WARN: (IMPPP-193):	The currently specified top spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal11 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:44:19    573s] **WARN: (IMPPP-193):	The currently specified bottom spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal11 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:44:19    573s] **WARN: (IMPPP-193):	The currently specified left spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal10 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:44:19    573s] **WARN: (IMPPP-193):	The currently specified right spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal10 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:44:19    573s] **WARN: (IMPPP-220):	The power planner does not create core rings outside the design boundary. Check the design boundary, or specify valid offsets.
+[11/03 18:44:19    573s] **WARN: (IMPPP-4051):	Failed to add rings, because the IO cells might contain gaps. Run the 'addIoFiller' command to fill gaps between the cells and try again.
+[11/03 18:44:19    573s] Type 'man IMPPP-4051' for more detail.
+[11/03 18:44:28    574s] <CMD> zoomBox -60.90400 -16.99000 102.90750 66.04850
+[11/03 18:44:29    574s] <CMD> zoomBox -47.41400 -11.28700 91.82600 59.29600
+[11/03 18:44:29    574s] <CMD> zoomBox -35.94750 -6.43900 82.40650 53.55650
+[11/03 18:44:30    574s] <CMD> zoomBox -76.77550 -23.70050 115.94550 73.99250
+[11/03 18:45:31    581s] <CMD> setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+[11/03 18:45:31    581s] The ring targets are set to core/block ring wires.
+[11/03 18:45:31    581s] addRing command will consider rows while creating rings.
+[11/03 18:45:31    581s] addRing command will disallow rings to go over rows.
+[11/03 18:45:31    581s] addRing command will ignore shorts while creating rings.
+[11/03 18:45:31    581s] <CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 0.7 bottom 0.7 left 0.7 right 0.7} -spacing {top 0.2 bottom 0.2 left 0.2 right 0.2} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+[11/03 18:45:31    581s] 
+[11/03 18:45:31    581s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1603.6M)
+[11/03 18:45:31    581s] **WARN: (IMPPP-193):	The currently specified top spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal11 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:45:31    581s] **WARN: (IMPPP-193):	The currently specified bottom spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal11 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:45:31    581s] **WARN: (IMPPP-193):	The currently specified left spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal10 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:45:31    581s] **WARN: (IMPPP-193):	The currently specified right spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal10 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:45:31    581s] **WARN: (IMPPP-220):	The power planner does not create core rings outside the design boundary. Check the design boundary, or specify valid offsets.
+[11/03 18:45:31    581s] **WARN: (IMPPP-4051):	Failed to add rings, because the IO cells might contain gaps. Run the 'addIoFiller' command to fill gaps between the cells and try again.
+[11/03 18:45:31    581s] Type 'man IMPPP-4051' for more detail.
+[11/03 18:49:04    604s] <CMD> setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+[11/03 18:49:04    604s] The ring targets are set to core/block ring wires.
+[11/03 18:49:04    604s] addRing command will consider rows while creating rings.
+[11/03 18:49:04    604s] addRing command will disallow rings to go over rows.
+[11/03 18:49:04    604s] addRing command will ignore shorts while creating rings.
+[11/03 18:49:04    604s] <CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 0.7 bottom 0.7 left 0.7 right 0.7} -spacing {top 0.2 bottom 0.2 left 0.2 right 0.2} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+[11/03 18:49:04    604s] 
+[11/03 18:49:04    604s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1601.6M)
+[11/03 18:49:04    604s] **WARN: (IMPPP-193):	The currently specified top spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal11 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:49:04    604s] **WARN: (IMPPP-193):	The currently specified bottom spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal11 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:49:04    604s] **WARN: (IMPPP-193):	The currently specified left spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal10 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:49:04    604s] **WARN: (IMPPP-193):	The currently specified right spacing 0.200000  might create min enclosed area violation. The required min enclosed area for layer Metal10 is 0.110000. If violation happens, increase the spacing to around 0.381662. The recommended spacing is the square root of min enclosure area.
+[11/03 18:49:04    604s] **WARN: (IMPPP-220):	The power planner does not create core rings outside the design boundary. Check the design boundary, or specify valid offsets.
+[11/03 18:49:04    604s] **WARN: (IMPPP-4051):	Failed to add rings, because the IO cells might contain gaps. Run the 'addIoFiller' command to fill gaps between the cells and try again.
+[11/03 18:49:04    604s] Type 'man IMPPP-4051' for more detail.
+[11/03 18:50:17    612s] **INFO (INTERRUPT): One more Ctrl-C to exit Innovus ...
+[11/03 18:51:02    616s] **INFO (INTERRUPT): One more Ctrl-C to exit Innovus ...
+[11/03 18:57:45    657s] <CMD> zoomBox -67.41750 -2.37950 71.82400 68.20400
+[11/03 18:57:47    657s] <CMD> zoomBox -77.37650 -9.08800 86.43700 73.95150
+[11/03 18:57:48    657s] <CMD> zoomBox -88.90150 -16.98000 103.82000 80.71350
+[11/03 18:57:49    657s] <CMD> zoomBox -88.90150 12.32850 103.82000 110.02200
+[11/03 18:57:51    658s] <CMD> zoomBox -88.90150 -16.98000 103.82000 80.71350
+[11/03 18:58:11    660s] <CMD> setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+[11/03 18:58:11    660s] The ring targets are set to core/block ring wires.
+[11/03 18:58:11    660s] addRing command will consider rows while creating rings.
+[11/03 18:58:11    660s] addRing command will disallow rings to go over rows.
+[11/03 18:58:11    660s] addRing command will ignore shorts while creating rings.
+[11/03 18:58:11    660s] <CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 0.7 bottom 0.7 left 0.7 right 0.7} -spacing {top 0.4 bottom 0.4 left 0.4 right 0.4} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+[11/03 18:58:11    660s] 
+[11/03 18:58:11    660s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1601.6M)
+[11/03 18:58:11    660s] **WARN: (IMPPP-220):	The power planner does not create core rings outside the design boundary. Check the design boundary, or specify valid offsets.
+[11/03 18:58:11    660s] **WARN: (IMPPP-4051):	Failed to add rings, because the IO cells might contain gaps. Run the 'addIoFiller' command to fill gaps between the cells and try again.
+[11/03 18:58:11    660s] Type 'man IMPPP-4051' for more detail.
+[11/03 18:59:00    665s] <CMD> setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+[11/03 18:59:00    665s] The ring targets are set to core/block ring wires.
+[11/03 18:59:00    665s] addRing command will consider rows while creating rings.
+[11/03 18:59:00    665s] addRing command will disallow rings to go over rows.
+[11/03 18:59:00    665s] addRing command will ignore shorts while creating rings.
+[11/03 18:59:00    665s] <CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 0.7 bottom 0.7 left 0.7 right 0.7} -spacing {top 0.4 bottom 0.4 left 0.4 right 0.4} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+[11/03 18:59:00    665s] 
+[11/03 18:59:00    665s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1601.6M)
+[11/03 18:59:00    665s] **WARN: (IMPPP-220):	The power planner does not create core rings outside the design boundary. Check the design boundary, or specify valid offsets.
+[11/03 18:59:00    665s] **WARN: (IMPPP-4051):	Failed to add rings, because the IO cells might contain gaps. Run the 'addIoFiller' command to fill gaps between the cells and try again.
+[11/03 18:59:00    665s] Type 'man IMPPP-4051' for more detail.
+[11/03 18:59:01    665s] <CMD> setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+[11/03 18:59:01    665s] The ring targets are set to core/block ring wires.
+[11/03 18:59:01    665s] addRing command will consider rows while creating rings.
+[11/03 18:59:01    665s] addRing command will disallow rings to go over rows.
+[11/03 18:59:01    665s] addRing command will ignore shorts while creating rings.
+[11/03 18:59:01    665s] <CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 0.7 bottom 0.7 left 0.7 right 0.7} -spacing {top 0.4 bottom 0.4 left 0.4 right 0.4} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+[11/03 18:59:01    665s] 
+[11/03 18:59:01    665s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1599.6M)
+[11/03 18:59:01    665s] **WARN: (IMPPP-220):	The power planner does not create core rings outside the design boundary. Check the design boundary, or specify valid offsets.
+[11/03 18:59:01    665s] **WARN: (IMPPP-4051):	Failed to add rings, because the IO cells might contain gaps. Run the 'addIoFiller' command to fill gaps between the cells and try again.
+[11/03 18:59:01    665s] Type 'man IMPPP-4051' for more detail.
+[11/03 18:59:02    665s] <CMD> setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+[11/03 18:59:02    665s] The ring targets are set to core/block ring wires.
+[11/03 18:59:02    665s] addRing command will consider rows while creating rings.
+[11/03 18:59:02    665s] addRing command will disallow rings to go over rows.
+[11/03 18:59:02    665s] addRing command will ignore shorts while creating rings.
+[11/03 18:59:02    665s] <CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 0.7 bottom 0.7 left 0.7 right 0.7} -spacing {top 0.4 bottom 0.4 left 0.4 right 0.4} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+[11/03 18:59:02    665s] 
+[11/03 18:59:02    665s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1599.6M)
+[11/03 18:59:02    665s] **WARN: (IMPPP-220):	The power planner does not create core rings outside the design boundary. Check the design boundary, or specify valid offsets.
+[11/03 18:59:02    665s] **WARN: (IMPPP-4051):	Failed to add rings, because the IO cells might contain gaps. Run the 'addIoFiller' command to fill gaps between the cells and try again.
+[11/03 18:59:02    665s] Type 'man IMPPP-4051' for more detail.
+[11/03 18:59:23    667s] <CMD> man IMPP-4051
+[11/03 18:59:23    667s] **ERROR: (IMPSYC-4018):	There is no man page for this message.
+<CMD> set sprCreateIeRingOffset 1.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeRingThreshold 1.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeRingJogDistance 1.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeRingLayers {}
+[11/03 19:00:06    671s] <CMD> set sprCreateIeRingOffset 1.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeRingThreshold 1.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeRingJogDistance 1.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeRingLayers {}
+[11/03 19:00:06    671s] <CMD> set sprCreateIeStripeWidth 10.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeStripeThreshold 1.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeStripeWidth 10.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeStripeThreshold 1.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeRingOffset 1.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeRingThreshold 1.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeRingJogDistance 1.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeRingLayers {}
+[11/03 19:00:06    671s] <CMD> set sprCreateIeStripeWidth 10.0
+[11/03 19:00:06    671s] <CMD> set sprCreateIeStripeThreshold 1.0
+[11/03 19:00:44    675s] <CMD> setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+[11/03 19:00:44    675s] The ring targets are set to core/block ring wires.
+[11/03 19:00:44    675s] addRing command will consider rows while creating rings.
+[11/03 19:00:44    675s] addRing command will disallow rings to go over rows.
+[11/03 19:00:44    675s] addRing command will ignore shorts while creating rings.
+[11/03 19:00:44    675s] <CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 0.7 bottom 0.7 left 0.7 right 0.7} -spacing {top 0.4 bottom 0.4 left 0.4 right 0.4} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+[11/03 19:00:44    675s] 
+[11/03 19:00:44    675s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1610.3M)
+[11/03 19:00:44    675s] **WARN: (IMPPP-220):	The power planner does not create core rings outside the design boundary. Check the design boundary, or specify valid offsets.
+[11/03 19:00:44    675s] **WARN: (IMPPP-4051):	Failed to add rings, because the IO cells might contain gaps. Run the 'addIoFiller' command to fill gaps between the cells and try again.
+[11/03 19:00:44    675s] Type 'man IMPPP-4051' for more detail.
+[11/03 19:01:50    682s] <CMD> zoomBox 53.87250 8.16750 12.26850 16.04800
+[11/03 19:01:52    682s] <CMD> fit
+[11/03 19:04:45    700s] <CMD> man addIOFiller
+[11/03 19:08:59    708s] **WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern '*FILL*'
+[11/03 19:08:59    708s] **ERROR: (TCLCMD-917):	Cannot find 'library cells' that match '*FILL*'
+
+[11/03 19:09:09    710s] Usage: get_lib_cells [-help] [-filter <expr>] [-nocase] [-quiet] [-regexp] { <pattern_list> | -of_objects <object_list> }
+[11/03 19:09:09    710s] 
+[11/03 19:09:09    710s] **ERROR: (IMPTCM-32):	Wrong number of arguments specified for command "CTE::get_lib_cells".
+
+[11/03 19:11:38    725s] <CMD> setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+[11/03 19:11:38    725s] The ring targets are set to core/block ring wires.
+[11/03 19:11:38    725s] addRing command will consider rows while creating rings.
+[11/03 19:11:38    725s] addRing command will disallow rings to go over rows.
+[11/03 19:11:38    725s] addRing command will ignore shorts while creating rings.
+[11/03 19:11:38    725s] <CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal11 bottom Metal11 left Metal10 right Metal10} -width {top 0.7 bottom 0.7 left 0.7 right 0.7} -spacing {top 0.4 bottom 0.4 left 0.4 right 0.4} -offset {top 0.6 bottom 0.6 left 0.6 right 0.6} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+[11/03 19:11:38    725s] 
+[11/03 19:11:38    725s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1607.7M)
+[11/03 19:11:38    725s] Ring generation is complete.
+[11/03 19:11:38    725s] vias are now being generated.
+[11/03 19:11:38    725s] addRing created 8 wires.
+[11/03 19:11:38    725s] ViaGen created 8 vias, deleted 0 via to avoid violation.
+[11/03 19:11:38    725s] +--------+----------------+----------------+
+[11/03 19:11:38    725s] |  Layer |     Created    |     Deleted    |
+[11/03 19:11:38    725s] +--------+----------------+----------------+
+[11/03 19:11:38    725s] | Metal10|        4       |       NA       |
+[11/03 19:11:38    725s] |  Via10 |        8       |        0       |
+[11/03 19:11:38    725s] | Metal11|        4       |       NA       |
+[11/03 19:11:38    725s] +--------+----------------+----------------+
+[11/03 19:11:53    726s] <CMD> zoomBox 2.30300 7.87850 46.94050 30.50600
+[11/03 19:11:54    726s] <CMD> zoomBox 2.30300 -3.43650 46.94050 19.19100
+[11/03 19:11:56    726s] <CMD> zoomBox 2.30300 -17.01450 46.94050 5.61300
+[11/03 19:11:57    727s] <CMD> zoomBox -26.16850 -27.24600 74.43550 23.75150
+[11/03 19:11:57    727s] <CMD> zoomBox -18.49150 -24.48750 67.02200 18.86050
+[11/03 19:11:58    727s] <CMD> zoomBox -6.41950 -20.15000 55.36400 11.16900
+[11/03 19:11:58    727s] <CMD> zoomBox -1.70550 -18.45600 50.81100 8.16550
+[11/03 19:11:58    727s] <CMD> zoomBox -26.17000 -27.24700 74.43650 23.75200
+[11/03 19:11:59    727s] <CMD> zoomBox 24.58700 -6.67800 22.89300 -17.80950
+[11/03 19:12:01    727s] <CMD> fit
+[11/03 19:12:02    727s] <CMD> zoomBox -18.07950 4.62350 67.43100 47.97000
+[11/03 19:12:02    727s] <CMD> zoomBox -11.17650 10.52400 61.50750 47.36850
+[11/03 19:12:03    727s] <CMD> zoomBox -0.32150 19.80200 52.19300 46.42250
+[11/03 19:12:03    727s] <CMD> zoomBox 3.91750 23.42550 48.55500 46.05300
+[11/03 19:12:05    728s] <CMD> zoomBox -0.32200 19.80200 52.19300 46.42250
+[11/03 19:12:05    728s] <CMD> zoomBox -18.08100 4.62250 67.43150 47.97000
+[11/03 19:12:06    728s] <CMD> zoomBox -26.20250 -2.31900 74.40050 48.67800
+[11/03 19:23:37    801s] <CMD> setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+[11/03 19:23:37    801s] addStripe will allow jog to connect padcore ring and block ring.
+[11/03 19:23:37    801s] 
+[11/03 19:23:37    801s] Stripes will stop at the boundary of the specified area.
+[11/03 19:23:37    801s] When breaking rings, the power planner will consider the existence of blocks.
+[11/03 19:23:37    801s] Stripes will not extend to closest target.
+[11/03 19:23:37    801s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[11/03 19:23:37    801s] Stripes will not be created over regions without power planning wires.
+[11/03 19:23:37    801s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[11/03 19:23:37    801s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[11/03 19:23:37    801s] Offset for stripe breaking is set to 0.
+[11/03 19:23:37    801s] <CMD> addStripe -nets {VDD VSS} -layer Metal1 -direction horizontal -width 0.25 -spacing 0.4 -set_to_set_distance 5 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal11 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal11 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+[11/03 19:23:37    801s] 
+[11/03 19:23:37    801s] Initialize fgc environment(mem: 1607.7M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1607.7M)
+[11/03 19:23:37    801s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1607.7M)
+[11/03 19:23:37    801s] Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1607.7M)
+[11/03 19:23:37    801s] Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1607.7M)
+[11/03 19:23:37    801s] Starting stripe generation ...
+[11/03 19:23:37    801s] Non-Default Mode Option Settings :
+[11/03 19:23:37    801s]   NONE
+[11/03 19:23:37    801s] Stripe generation is complete.
+[11/03 19:23:37    801s] vias are now being generated.
+[11/03 19:23:37    801s] addStripe created 18 wires.
+[11/03 19:23:37    801s] ViaGen created 324 vias, deleted 0 via to avoid violation.
+[11/03 19:23:37    801s] +--------+----------------+----------------+
+[11/03 19:23:37    801s] |  Layer |     Created    |     Deleted    |
+[11/03 19:23:37    801s] +--------+----------------+----------------+
+[11/03 19:23:37    801s] | Metal1 |       18       |       NA       |
+[11/03 19:23:37    801s] |  Via1  |       36       |        0       |
+[11/03 19:23:37    801s] |  Via2  |       36       |        0       |
+[11/03 19:23:37    801s] |  Via3  |       36       |        0       |
+[11/03 19:23:37    801s] |  Via4  |       36       |        0       |
+[11/03 19:23:37    801s] |  Via5  |       36       |        0       |
+[11/03 19:23:37    801s] |  Via6  |       36       |        0       |
+[11/03 19:23:37    801s] |  Via7  |       36       |        0       |
+[11/03 19:23:37    801s] |  Via8  |       36       |        0       |
+[11/03 19:23:37    801s] |  Via9  |       36       |        0       |
+[11/03 19:23:37    801s] +--------+----------------+----------------+
+[11/03 19:24:06    804s] <CMD> zoomBox -11.25350 8.37950 41.26250 35.00050
+[11/03 19:24:07    804s] <CMD> zoomBox -1.62800 15.88050 21.67500 27.69300
+[11/03 19:24:19    805s] <CMD> zoomBox -12.08200 7.99200 40.43850 34.61550
+[11/03 19:24:19    805s] <CMD> zoomBox -23.89000 -0.91800 61.63200 42.43450
+[11/03 19:24:20    805s] <CMD> zoomBox -35.74150 -9.80650 82.62850 50.19700
+[11/03 19:24:22    805s] <CMD> zoomBox -27.86200 -4.84200 72.75250 46.16100
+[11/03 19:25:16    811s] <CMD> setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+[11/03 19:25:16    811s] addStripe will allow jog to connect padcore ring and block ring.
+[11/03 19:25:16    811s] 
+[11/03 19:25:16    811s] Stripes will stop at the boundary of the specified area.
+[11/03 19:25:16    811s] When breaking rings, the power planner will consider the existence of blocks.
+[11/03 19:25:16    811s] Stripes will not extend to closest target.
+[11/03 19:25:16    811s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[11/03 19:25:16    811s] Stripes will not be created over regions without power planning wires.
+[11/03 19:25:16    811s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[11/03 19:25:16    811s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[11/03 19:25:16    811s] Offset for stripe breaking is set to 0.
+[11/03 19:25:16    811s] <CMD> addStripe -nets {VDD VSS} -layer Metal6 -direction vertical -width 0.25 -spacing 0.4 -set_to_set_distance 5 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal11 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal11 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+[11/03 19:25:16    811s] 
+[11/03 19:25:16    811s] Initialize fgc environment(mem: 1607.7M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1607.7M)
+[11/03 19:25:16    811s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1607.7M)
+[11/03 19:25:16    811s] Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1607.7M)
+[11/03 19:25:16    811s] Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1607.7M)
+[11/03 19:25:16    811s] Starting stripe generation ...
+[11/03 19:25:16    811s] Non-Default Mode Option Settings :
+[11/03 19:25:16    811s]   NONE
+[11/03 19:25:16    811s] Stripe generation is complete.
+[11/03 19:25:16    811s] vias are now being generated.
+[11/03 19:25:16    811s] addStripe created 18 wires.
+[11/03 19:25:16    811s] ViaGen created 990 vias, deleted 0 via to avoid violation.
+[11/03 19:25:16    811s] +--------+----------------+----------------+
+[11/03 19:25:16    811s] |  Layer |     Created    |     Deleted    |
+[11/03 19:25:16    811s] +--------+----------------+----------------+
+[11/03 19:25:16    811s] |  Via1  |       162      |        0       |
+[11/03 19:25:16    811s] |  Via2  |       162      |        0       |
+[11/03 19:25:16    811s] |  Via3  |       162      |        0       |
+[11/03 19:25:16    811s] |  Via4  |       162      |        0       |
+[11/03 19:25:16    811s] |  Via5  |       162      |        0       |
+[11/03 19:25:16    811s] | Metal6 |       18       |       NA       |
+[11/03 19:25:16    811s] |  Via6  |       36       |        0       |
+[11/03 19:25:16    811s] |  Via7  |       36       |        0       |
+[11/03 19:25:16    811s] |  Via8  |       36       |        0       |
+[11/03 19:25:16    811s] |  Via9  |       36       |        0       |
+[11/03 19:25:16    811s] |  Via10 |       36       |        0       |
+[11/03 19:25:16    811s] +--------+----------------+----------------+
+[11/03 19:25:45    814s] <CMD> undo
+[11/03 19:25:49    815s] <CMD> redo
+[11/03 19:25:53    815s] <CMD> undo
+[11/03 19:27:10    824s] <CMD> setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal11 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+[11/03 19:27:10    824s] addStripe will allow jog to connect padcore ring and block ring.
+[11/03 19:27:10    824s] 
+[11/03 19:27:10    824s] Stripes will stop at the boundary of the specified area.
+[11/03 19:27:10    824s] When breaking rings, the power planner will consider the existence of blocks.
+[11/03 19:27:10    824s] Stripes will not extend to closest target.
+[11/03 19:27:10    824s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[11/03 19:27:10    824s] Stripes will not be created over regions without power planning wires.
+[11/03 19:27:10    824s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[11/03 19:27:10    824s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[11/03 19:27:10    824s] Offset for stripe breaking is set to 0.
+[11/03 19:27:10    824s] <CMD> addStripe -nets {VDD VSS} -layer Metal6 -direction vertical -width 0.25 -spacing 0.4 -set_to_set_distance 5 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal11 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal11 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+[11/03 19:27:10    824s] 
+[11/03 19:27:10    824s] Initialize fgc environment(mem: 1608.0M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1608.0M)
+[11/03 19:27:10    824s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1608.0M)
+[11/03 19:27:10    824s] Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1608.0M)
+[11/03 19:27:10    824s] Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1608.0M)
+[11/03 19:27:10    824s] Starting stripe generation ...
+[11/03 19:27:10    824s] Non-Default Mode Option Settings :
+[11/03 19:27:10    824s]   NONE
+[11/03 19:27:10    824s] Stripe generation is complete.
+[11/03 19:27:10    824s] vias are now being generated.
+[11/03 19:27:10    824s] addStripe created 18 wires.
+[11/03 19:27:10    824s] ViaGen created 990 vias, deleted 0 via to avoid violation.
+[11/03 19:27:10    824s] +--------+----------------+----------------+
+[11/03 19:27:10    824s] |  Layer |     Created    |     Deleted    |
+[11/03 19:27:10    824s] +--------+----------------+----------------+
+[11/03 19:27:10    824s] |  Via1  |       162      |        0       |
+[11/03 19:27:10    824s] |  Via2  |       162      |        0       |
+[11/03 19:27:10    824s] |  Via3  |       162      |        0       |
+[11/03 19:27:10    824s] |  Via4  |       162      |        0       |
+[11/03 19:27:10    824s] |  Via5  |       162      |        0       |
+[11/03 19:27:10    824s] | Metal6 |       18       |       NA       |
+[11/03 19:27:10    824s] |  Via6  |       36       |        0       |
+[11/03 19:27:10    824s] |  Via7  |       36       |        0       |
+[11/03 19:27:10    824s] |  Via8  |       36       |        0       |
+[11/03 19:27:10    824s] |  Via9  |       36       |        0       |
+[11/03 19:27:10    824s] |  Via10 |       36       |        0       |
+[11/03 19:27:10    824s] +--------+----------------+----------------+
+[11/03 19:27:12    824s] **ERROR: (IMPSYT-6000):	No Object Selected.
+[11/03 19:27:26    827s] **ERROR: (IMPSYT-6000):	No Object Selected.
+[11/03 19:27:29    829s] **ERROR: (IMPSYT-6000):	No Object Selected.
+[11/03 19:27:32    830s] <CMD> undo
+[11/03 19:27:47    833s] 
+--------------------------------------------------------------------------------
+Exiting Innovus on Tue Nov  3 19:27:47 2026
+  Total CPU time:     0:13:53
+  Total real time:    1:28:16
+  Peak memory (main): 1642.83MB
+
+[11/03 19:27:47    833s] 
+[11/03 19:27:47    833s] *** Memory Usage v#1 (Current mem = 1608.031M, initial mem = 483.863M) ***
+[11/03 19:27:47    833s] 
+[11/03 19:27:47    833s] *** Summary of all messages that are not suppressed in this session:
+[11/03 19:27:47    833s] Severity  ID               Count  Summary                                  
+[11/03 19:27:47    833s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[11/03 19:27:47    833s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[11/03 19:27:47    833s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[11/03 19:27:47    833s] ERROR     IMPSYT-16088         2  Specify the name of Library Set.         
+[11/03 19:27:47    833s] ERROR     IMPSYT-6000          6  No Object Selected.                      
+[11/03 19:27:47    833s] ERROR     IMPSYC-4018          1  There is no man page for this message.   
+[11/03 19:27:47    833s] WARNING   IMPPP-193           12  The currently specified %s spacing %f %s...
+[11/03 19:27:47    833s] WARNING   IMPPP-4051           8  Failed to add rings, because the IO cell...
+[11/03 19:27:47    833s] WARNING   IMPPP-220            8  The power planner does not create core r...
+[11/03 19:27:47    833s] ERROR     IMPTCM-32            1  Wrong number of arguments specified for ...
+[11/03 19:27:47    833s] WARNING   TCLCMD-513           1  The software could not find a matching o...
+[11/03 19:27:47    833s] ERROR     TCLCMD-917           1  Cannot find '%s' that match '%s'         
+[11/03 19:27:47    833s] ERROR     TCLCMD-982           2  Missing required argument '%s' in comman...
+[11/03 19:27:47    833s] WARNING   TCLCMD-1461          2  Skipped unsupported command: %s          
+[11/03 19:27:47    833s] WARNING   TECHLIB-302          1  No function defined for cell '%s'. The c...
+[11/03 19:27:47    833s] *** Message Summary: 38 warning(s), 13 error(s)
+[11/03 19:27:47    833s] 
+[11/03 19:27:47    833s] --- Ending "Innovus" (totcpu=0:13:53, real=1:28:15, mem=1608.0M) ---
